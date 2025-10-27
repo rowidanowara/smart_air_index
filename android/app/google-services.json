@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "561076686433",
+    "firebase_url": "https://smart-air-index-rowida-default-rtdb.firebaseio.com",
+    "project_id": "smart-air-index-rowida",
+    "storage_bucket": "smart-air-index-rowida.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:561076686433:android:09ac7e6e66ed8b89986420",
+        "android_client_info": {
+          "package_name": "com.example.homepage"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCD0qGrJCJsxniVjaBMVvUP0w4ne5-kpTs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
